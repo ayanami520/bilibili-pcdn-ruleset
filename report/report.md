@@ -4,8 +4,8 @@
 
 | 项 | 值 |
 |---|---|
-| 产物 | `dist/bili-pcdn.srs` — 242 B |
-| 匹配器 | domain_suffix=9 · domain_keyword=2 · domain_regex=1 |
+| 产物 | `dist/bili-pcdn.srs` — 250 B |
+| 匹配器 | domain_suffix=10 · domain_keyword=2 · domain_regex=1 |
 | 自测 | 7 项全过（3 正向 / 3 反向 / +1 主域）|
 
 ## 订阅地址
@@ -21,9 +21,9 @@ sing-box（binary）: https://gh-proxy.com/https://raw.githubusercontent.com/aya
 ```
 # 上游锁定信息 —— 由 scripts/collect.sh 生成（采集策略：跟随 master 最新）
 # 本文件用于检测"上游判定逻辑是否变了"：变了会体现在报告里，便于人工复核。
-84d7861ab9136aa72fb079b2a40dccc94655ff5c2d609aba6054fc26dd145995  src/core/player/cdn-classify.ts
+e54128101e59ba3d6346a4862957e34bff65f5941ffeb98cc8531aceff90907d  src/core/player/cdn-classify.ts
 8973fd0464ff88e66186f8699448a1df9e4cfec992efae97b3da3dd864fa3415  src/modules/no-p2p/policy.ts
-# 抽取统计: 上游条目=9  domain_suffix=9  domain_keyword=2  domain_regex=1
+# 抽取统计: 上游条目=10  domain_suffix=10  domain_keyword=2  domain_regex=1
 ```
 
 采集明细见 [`report/collect.md`](collect.md)。

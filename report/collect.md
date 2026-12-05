@@ -6,10 +6,10 @@
 | 项 | 值 |
 |---|---|
 | 上游 master | `https://raw.githubusercontent.com/SukkaW/Make-Bilibili-Great-Than-Ever-Before/master` |
-| cdn-classify.ts | 119 行 · sha256 `84d7861ab9136aa72fb079b2a40dccc94655ff5c2d609aba6054fc26dd145995` |
+| cdn-classify.ts | 132 行 · sha256 `e54128101e59ba3d6346a4862957e34bff65f5941ffeb98cc8531aceff90907d` |
 | no-p2p/policy.ts | 59 行 · sha256 `8973fd0464ff88e66186f8699448a1df9e4cfec992efae97b3da3dd864fa3415` |
-| 抽取条目 | 上游 9 条 |
-| 产出 | `domain_suffix` 9 · `domain_keyword` 2 · `domain_regex` 1 |
+| 抽取条目 | 上游 10 条 |
+| 产出 | `domain_suffix` 10 · `domain_keyword` 2 · `domain_regex` 1 |
 
 ## 逐条映射
 
@@ -23,6 +23,7 @@
 | `.ahdohpiechei.com` | domain_suffix: ahdohpiechei.com |
 | `.mountaintoys.cn` | domain_suffix: mountaintoys.cn |
 | `.bvmlt.top` | domain_suffix: bvmlt.top |
+| `yirujs.com` | domain_suffix: yirujs.com |
 | `upos-sz-mirror14b.bilivideo.com` | domain_suffix: upos-sz-mirror14b.bilivideo.com |
 
 ## 盲区（域名层拦不住的部分）
