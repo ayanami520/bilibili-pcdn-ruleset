@@ -6,7 +6,7 @@
 | 项 | 值 |
 |---|---|
 | 上游 master | `https://raw.githubusercontent.com/SukkaW/Make-Bilibili-Great-Than-Ever-Before/master` |
-| cdn-classify.ts | 132 行 · sha256 `e54128101e59ba3d6346a4862957e34bff65f5941ffeb98cc8531aceff90907d` |
+| cdn-classify.ts | 142 行 · sha256 `aa344a3d0f12a342e57cf24928a36c14b91f1d277cf5cf673bccd9242d57cf9f` |
 | no-p2p/policy.ts | 59 行 · sha256 `8973fd0464ff88e66186f8699448a1df9e4cfec992efae97b3da3dd864fa3415` |
 | 抽取条目 | 上游 10 条 |
 | 产出 | `domain_suffix` 10 · `domain_keyword` 2 · `domain_regex` 1 |
