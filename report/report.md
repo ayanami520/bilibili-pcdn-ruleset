@@ -21,7 +21,7 @@ sing-box（binary）: https://gh-proxy.com/https://raw.githubusercontent.com/aya
 ```
 # 上游锁定信息 —— 由 scripts/collect.sh 生成（采集策略：跟随 master 最新）
 # 本文件用于检测"上游判定逻辑是否变了"：变了会体现在报告里，便于人工复核。
-aa344a3d0f12a342e57cf24928a36c14b91f1d277cf5cf673bccd9242d57cf9f  src/core/player/cdn-classify.ts
+4bbc2d3f79910d0f9db3a8a3f19dbec8f815f605337ff30da574f2b7f8664e07  src/core/player/cdn-classify.ts
 8973fd0464ff88e66186f8699448a1df9e4cfec992efae97b3da3dd864fa3415  src/modules/no-p2p/policy.ts
 # 抽取统计: 上游条目=10  domain_suffix=10  domain_keyword=2  domain_regex=1
 ```
